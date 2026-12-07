@@ -26,7 +26,7 @@ ratchet and a private one isn't.
 | 2 | Nov 9–15 | A2 Python Idioms for a Java Engineer | [→](entries/week-02.md) |
 | 3 | Nov 16–22 | A3 Types & Data Modelling | [→](entries/week-03.md) |
 | 4 | Nov 23–29 | A4 Decorators, Context Managers, Generators | [→](entries/week-04.md) |
-| 5 | Nov 30–Dec 6 | A5 Async, Errors, Packaging | |
+| 5 | Nov 30–Dec 6 | A5 Async, Errors, Packaging | [→](entries/week-05.md) |
 | 6 | Dec 7–13 | A6 Linux & Toolchain · 🏁 Block A | |
 | 7 | Dec 14–20 | B1 FastAPI Fundamentals | |
 | 8 | Dec 21–27 | ⏸ Buffer | |
